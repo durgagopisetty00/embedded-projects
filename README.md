@@ -21,6 +21,3 @@ embedded-projects/
 │   └── tools/         PC-side scripts (Python), if any
 └── ...
 ```
-
-## Tools
-C · STM32CubeIDE · arm-none-eabi-gcc · CMake · Python
