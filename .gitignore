@@ -1,0 +1,45 @@
+# Build output (IAR, CubeIDE, GCC, CMake)
+Debug/
+Release/
+build/
+Exe/
+Obj/
+List/
+*.o
+*.d
+*.elf
+*.map
+*.hex
+*.bin
+*.out
+*.lst
+
+# IAR per-user and generated files
+settings/
+*.dep
+*.ewt
+*.dni
+*.wsdt
+*.dbgdt
+*.crun
+
+# CubeIDE / Eclipse per-user files
+.metadata/
+.settings/
+*.launch
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets: never commit
+.env
+*.key
+*.pem
